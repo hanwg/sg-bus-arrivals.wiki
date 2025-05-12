@@ -2,8 +2,9 @@
 
 ## Testing
 
-Run `pip install -r requirements.test.txt` to install test dependencies.
-Run `pytest` to execute tests with coverage.
+1. Activate the python virtual environment: `source /home/vscode/.local/ha-venv/bin/activate`
+2. Run `pip install -r requirements.test.txt` to install test dependencies.
+3. Run `pytest` to execute tests with coverage.
 
 # References
 
